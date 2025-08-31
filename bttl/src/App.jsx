@@ -12,8 +12,8 @@ import peace from'./assets/bttl-react/peace.JPG';
 import noble2 from'./assets/bttl-react/noble2.jpg';
 import Portrait from './assets/bttl-react/Portrait-1.JPG';
 import Mobile from './assets/bttl-react/Portrait-4.PNG';
-import Event from './assets/bttl-react/Portrait-3.jpg';
-import Content from './assets/bttl-react/Portrait-5.jpg';
+import Event from './assets/bttl-react/Portrait-3.JPG';
+import Content from './assets/bttl-react/Portrait-5.JPG';
 import  Lightroom  from './assets/bttl-react/Portrait-6.PNG';
 import bttl from './assets/bttl-react/BTTL.png'
 function App() {
